@@ -1,6 +1,6 @@
-##### About
+##### ABOUT
 [Home](home)
 
-##### File Formats
+##### FILE FORMATS
 [Home](file-formats)
 [VDF files](vdf-file-format)
