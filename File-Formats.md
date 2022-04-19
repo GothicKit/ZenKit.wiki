@@ -6,6 +6,8 @@ custom formats for specifically made with [Direct3D](https://en.wikipedia.org/wi
 use some proprietary API developed by Microsoft at the time. One example of this is
 [DirectMusic](https://en.wikipedia.org/wiki/DirectMusic) which is used for the in-game music.
 
+All of the files used by the _ZenGin_ are binary files with the little-endian byte order.
+
 ## 3rd-party formats
 
 The _ZenGin_ uses the following 3rd-party file formats:
