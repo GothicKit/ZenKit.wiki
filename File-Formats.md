@@ -22,3 +22,9 @@ For all of these, Open Source parsers are available, however some of them are no
 there is [libdmusic](https://github.com/libdmusic/libdmusic), for _DXT_ decompression there is 
 [squish](https://sourceforge.net/projects/libsquish/), [stb](https://github.com/nothings/stb) can also decompress
 _DXT_-compressed files and can read in _TGA_ files and [ffmpeg](https://github.com/FFmpeg/FFmpeg) can load Bink video.
+
+# Formats
+
+| Name                   | Extension | Description                                                                   |
+|------------------------|-----------|-------------------------------------------------------------------------------|
+| [VDF](vdf-file-format)  | `.VDF`    | A container file format for storing a directory structure (similar to [tar](https://en.wikipedia.org/wiki/Tar_(computing))) |
