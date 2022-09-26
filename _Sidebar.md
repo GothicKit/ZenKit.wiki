@@ -1,8 +1,8 @@
 ### General
-→ [[Home|home]]<br />
+→ [[🏠 Home|🏠-home]]<br />
 → [[🔰 Getting started|🔰-Getting-started]]<br />
 
 ***
 
 ### Reference
-→ [[File type reference|file-type-reference]]
+→ [[📖 File type reference|📖-file-type-reference]]
