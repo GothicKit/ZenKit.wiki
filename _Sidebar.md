@@ -1,6 +1,6 @@
 ### General
 → [[Home|home]]<br />
-→ [[Getting started|getting-started]]<br />
+→ [[🔰 Getting started|🔰-Getting-started]]<br />
 
 ***
 
