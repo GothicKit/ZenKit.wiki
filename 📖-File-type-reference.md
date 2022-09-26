@@ -41,7 +41,7 @@ The _ZenGin_ uses the following 3rd-party file formats:
 * [TGA](https://en.wikipedia.org/wiki/Truevision_TGA) for uncompressed images
 * [Bink](http://www.radgametools.com/bnkmain.htm) for cutscene videos
 
-For all of these, Open Source parsers are available, however some of them are no longer supported. For _DirectMusic_
+For all of these, Open Source parsers are available, however some of them are no longer maintained. For _DirectMusic_
 there is [libdmusic](https://github.com/libdmusic/libdmusic), for _DXT_ decompression there is 
 [squish](https://sourceforge.net/projects/libsquish/), [stb](https://github.com/nothings/stb) can also decompress
 _DXT_-compressed files and can read in _TGA_ files and [ffmpeg](https://github.com/FFmpeg/FFmpeg) can load Bink video.
