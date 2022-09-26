@@ -76,6 +76,12 @@ int main(int argc, const char** argv) {
 }
 ```
 
+To run this, compile it while linking against `phoenix` and execute the resulting binary in a terminal giving it the path to the `Data/textures.vdf` file in any Gothic or Gothic II installation like this:
+
+```sh
+./a.out /path/to/gothic/Data/textures.VDF
+```
+
 The most important data structure in _phoenix_ is the `buffer`. It encapsulates raw bytes and is used to read other primitive types from files. Basically every public parsing API in _phoenix_ accepts a `buffer` as input. As you can see, in this case we get a buffer by `open()`-ing a VDF entry, but we can also obtain one by calling `buffer::mmap()`, `buffer::read()` or `buffer::of()`. The functionality of each is described in the C++ documentation strings.
 
 More examples can be found in the [examples/](https://github.com/lmichaelis/phoenix/tree/main/examples) directory of the project.
