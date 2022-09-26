@@ -1,5 +1,5 @@
 ### General
-→ [[🏠 Home|🏠-home]]<br />
+→ [[🏠 Home|home]]<br />
 → [[🔰 Getting started|🔰-Getting-started]]<br />
 
 ***
