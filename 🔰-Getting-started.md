@@ -39,7 +39,7 @@ You can also do this without using Git by using CMake's [FetchContent](https://c
 
 ## A basic example
 
-This is a basic example of how to use _phoenix_. It opens a [[📁 Virtual Disk File\|📁-format-vdf]] (`.VDF`) and read a single entry from it. It then parses that entry as a [[📁 Font\|📁-format-fnt]] and prints the name of the associated texture file to the terminal.
+This is a basic example of how to use _phoenix_. It opens a [[📁 Virtual Disk File\|📁-Virtual-Disk-File-(.VDF)]] (`.VDF`) and read a single entry from it. It then parses that entry as a [[📁 Font\|📁-format-fnt]] and prints the name of the associated texture file to the terminal.
 
 ```cpp
 #include <phoenix/vdfs.hh>  // required to load VDF files
