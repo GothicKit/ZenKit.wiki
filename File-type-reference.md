@@ -1,5 +1,3 @@
-# ZenGin file formats
-
 The _ZenGin_ uses a lot of custom file formats to store game data like meshes, animations and textures. Originally these
 custom formats for specifically made with [Direct3D](https://en.wikipedia.org/wiki/Direct3D#Direct3D_8.0) and later
 [DirectX](https://en.wikipedia.org/wiki/DirectX#DirectX_9) in mind and are thus sometimes confusing to understand or
