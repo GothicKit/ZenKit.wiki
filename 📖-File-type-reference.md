@@ -26,7 +26,7 @@ The following is a list of file types and formats used by ZenGin.
 | [[📁 Text/Cutscenes\|📁-format-csl]]           | `.BIN`, `.CSL`, `.DAT`, `.LSC` | Contains text and cutscene data                                                                                            | `messages`           |
 | [[📁 Model Script\|📁-format-mds]]             |             `.MDS`             | Contains model animation script data and associated hierarchy and mesh information                                         | `model_script`       |
 | [[📁 Model Script Binary\|📁-format-msb]]      |             `.MSB`             | Contains model animation script data and associated hierarchy and mesh information (binary form)                           | `model_script`       |
-| [[📁 Virtual Disk\|📁-format-vdf]]             |             `.VDF`             | Contains a directory structure containing multiple files; similar to [tar](https://en.wikipedia.org/wiki/Tar_(computing)). | `vdf_file`           |
+| [[📁 Virtual Disk\|📁-Virtual-Disk-File-(.VDF)]]             |             `.VDF`             | Contains a directory structure containing multiple files; similar to [tar](https://en.wikipedia.org/wiki/Tar_(computing)). | `vdf_file`           |
 
 
 ## 3rd-party formats
