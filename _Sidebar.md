@@ -1,3 +1,3 @@
 ### About
-[Home](home)<br />
-[Files](file-formats)
+[[Home|home]]<br />
+
