@@ -12,21 +12,21 @@ The following is a list of file types and formats used by ZenGin.
 
 | Format                   |           Extension            | Description                                                                                                                | _phoenix_ Class Name |
 |--------------------------|:------------------------------:|----------------------------------------------------------------------------------------------------------------------------|----------------------|
-| [[Model Animation\|format-man]] |             `.MAN`             | Contains animations for a model                                                                                            | `animation`          |
-| [[Model Hierarchy\|format-mdh]] |             `.MDH`             | Contains skeletal information for a model                                                                                  | `model_hierarchy`    |
-| [[Model Mesh\|format-mdm]]      |             `.MDM`             | Contains the mesh of a model                                                                                               | `model_mesh`         |
-| [[Model\|format-mdl]]                    |             `.MDL`             | Contains a mesh and a hierarchy which make up a model                                                                      | `model`              |
-| [[Morph Mesh Binary\|format-mmb]]        |             `.MMB`             | Contains a morph mesh with its mesh, skeleton and animation data                                                           | `morph_mesh`         |
-| [[Multi Resolution Mesh\|format-mrm]]    |             `.MRM`             | Contains a mesh with [CLOD](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) information                 | `proto_mesh`         |
-| [[Mesh\|format-msh]]                     |             `.MSH`             | Contains mesh vertices and vertex features like materials                                                                  | `mesh`               |
-| [[Daedalus Script Binaries\|format-script]] |             `.DAT`             | Contains a compiled _Daedalus_ script                                                                                      | `script`             |
-| [[Texture\|format-tex]]                  |             `.TEX`             | Contains texture data in a variety of formats                                                                              | `texture`            |
-| [[Font\|format-fnt]]                     |             `.FNT`             | Contains font data                                                                                                         | `font`               |
-| [[ZenGin Archive\|format-zen]]           |             `.ZEN`             | Contains various structured data. Used mostly for world hierarchy data and object persistence.                             | `archive`            |
-| [[Text/Cutscenes\|format-csl]]           | `.BIN`, `.CSL`, `.DAT`, `.LSC` | Contains text and cutscene data                                                                                            | `messages`           |
-| [[Model Script\|format-mds]]             |             `.MDS`             | Contains model animation script data and associated hierarchy and mesh information                                         | `model_script`       |
-| [[Model Script Binary\|format-msb]]      |             `.MSB`             | Contains model animation script data and associated hierarchy and mesh information (binary form)                           | `model_script`       |
-| [[Virtual Disk\|format-vdf]]             |             `.VDF`             | Contains a directory structure containing multiple files; similar to [tar](https://en.wikipedia.org/wiki/Tar_(computing)). | `vdf_file`           |
+| [[📁 Model Animation\|📁-format-man]] |             `.MAN`             | Contains animations for a model                                                                                            | `animation`          |
+| [[📁 Model Hierarchy\|📁-format-mdh]] |             `.MDH`             | Contains skeletal information for a model                                                                                  | `model_hierarchy`    |
+| [[📁 Model Mesh\|📁-format-mdm]]      |             `.MDM`             | Contains the mesh of a model                                                                                               | `model_mesh`         |
+| [[📁 Model\|📁-format-mdl]]                    |             `.MDL`             | Contains a mesh and a hierarchy which make up a model                                                                      | `model`              |
+| [[📁 Morph Mesh Binary\|📁-format-mmb]]        |             `.MMB`             | Contains a morph mesh with its mesh, skeleton and animation data                                                           | `morph_mesh`         |
+| [[📁 Multi Resolution Mesh\|📁-format-mrm]]    |             `.MRM`             | Contains a mesh with [CLOD](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) information                 | `proto_mesh`         |
+| [[📁 Mesh\|📁-format-msh]]                     |             `.MSH`             | Contains mesh vertices and vertex features like materials                                                                  | `mesh`               |
+| [[📁 Daedalus Script Binaries\|📁-format-script]] |             `.DAT`             | Contains a compiled _Daedalus_ script                                                                                      | `script`             |
+| [[📁 Texture\|📁-format-tex]]                  |             `.TEX`             | Contains texture data in a variety of formats                                                                              | `texture`            |
+| [[📁 Font\|📁-format-fnt]]                     |             `.FNT`             | Contains font data                                                                                                         | `font`               |
+| [[📁 ZenGin Archive\|📁-format-zen]]           |             `.ZEN`             | Contains various structured data. Used mostly for world hierarchy data and object persistence.                             | `archive`            |
+| [[📁 Text/Cutscenes\|📁-format-csl]]           | `.BIN`, `.CSL`, `.DAT`, `.LSC` | Contains text and cutscene data                                                                                            | `messages`           |
+| [[📁 Model Script\|📁-format-mds]]             |             `.MDS`             | Contains model animation script data and associated hierarchy and mesh information                                         | `model_script`       |
+| [[📁 Model Script Binary\|📁-format-msb]]      |             `.MSB`             | Contains model animation script data and associated hierarchy and mesh information (binary form)                           | `model_script`       |
+| [[📁 Virtual Disk\|📁-format-vdf]]             |             `.VDF`             | Contains a directory structure containing multiple files; similar to [tar](https://en.wikipedia.org/wiki/Tar_(computing)). | `vdf_file`           |
 
 
 ## 3rd-party formats
