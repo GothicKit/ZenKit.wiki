@@ -1,0 +1,2 @@
+To get started using _phoenix_, you will first need to add it to your project as a library. This page will show you two ways of doing that but there are a lot more ways you can use. This page will also give you a brief overview of _phoenix_ and provide a simple example. You can find a list of file types and information about loading them with _phoenix_ in the [[file type reference|file-type-reference]].
+
