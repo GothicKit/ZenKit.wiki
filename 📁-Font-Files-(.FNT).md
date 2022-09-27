@@ -24,13 +24,16 @@ int main(int, const char** argv) {
 
 ### Dealing with glyphs
 
-To render a font, first the font texture must be loaded. It 
+To render a font, first the font [📁 Texture](📁-Texture-Files-(.TEX)) must be loaded. Its name is saved in the `phoenix::font::name` variable. Each of the 256 glyphs of the font then contains two UV-coordinates denoting the top and bottom corner of a subsection of said texture. These UV-coordinates are between 0 and 1 so they have to be scaled to the actual width and height of the image by multiplying them. The subsection contains the actual image data for the glyph.
+
+Since each glyph is saved at the same index as the number representation of its character in [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252), to get the glyph for the character `'a'`, one can just `font.glyphs[(int) 'a']` to get the correct glyph name, assuming that `'a'` follows  _Windows-1252_ encoding. 
 
 <details open>
 <summary>📎 Example</summary>
 
 ```cpp
 #include <phoenix/font.hh>
+#include <phoenix/texture.hh>
 
 int main(int, const char** argv) {
     auto font_buffer = phoenix::buffer::mmap("A.fnt");
