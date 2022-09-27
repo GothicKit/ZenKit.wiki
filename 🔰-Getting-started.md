@@ -14,9 +14,6 @@ git submodule add https://github.com/lmichaelis/phoenix.git path-to-submodule-di
 
 # ... or this to use a phoenix release (recommended)
 git submodule add -b v1.0 https://github.com/lmichaelis/phoenix.git path-to-submodule-directory/phoenix
-
-# and additionally to fetch phoenix' submodules (required)
-git submodule update --init --recursive path-to-submodule-directory/phoenix
 ```
 
 After doing this, open your `CMakeLists.txt` file and add a line `add_subdirectory(path-to-submodule-directory/phoenix)` to it. You can now add `phoenix` to your `target_link_libraries(...)`. Make sure to also commit the new directory to your repository, otherwise it will only exist in your local file system.
