@@ -27,6 +27,8 @@ The save-game's thumbnail is stored in the `save_game::thumbnail` member, should
 
 ## Accessing saved world data
 
+> ⚠️ The parsing logic for worlds does not currently work correctly with save-games! ⚠️
+
 Using `save_game::open_world_save`, the data for a saved world can be obtained. It still has to be parsed using `phoenix::world::parse`.
 
 ```cpp
